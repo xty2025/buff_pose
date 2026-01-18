@@ -1,0 +1,23 @@
+# 数据集根目录。确保这个路径是正确的。
+path: 'D:\狼牙-梯队任务（暑假 ）\狼牙-yolo\result'
+
+# 训练、验证和测试图像的相对路径
+train: images/train
+val: images/val
+test: images/test
+
+# 类别信息
+# 类别数量 (number of classes)
+nc: 8
+
+# 类别名称 (class names)。请用你的实际类别名称和索引替换。
+names:
+  0: plane
+  1: hero
+  2: engineer
+  3: infantry
+  4: smallbase
+  5: frontbase
+  6: drone
+  7: shaobing
+
